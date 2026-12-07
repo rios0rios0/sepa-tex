@@ -99,7 +99,8 @@ After compilation the generated PDF will be `document.pdf` in the same directory
 
 ## Document Class Options
 
-All `document.tex` files use a configuration block similar to:
+The `article/` documents use a configuration block like this one; the `project/`
+variant drops `article` and adds `openright`:
 
 ```latex
 \documentclass[
