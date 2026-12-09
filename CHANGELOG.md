@@ -22,6 +22,13 @@ Exceptions are acceptable depending on the circumstances (critical bug fixes tha
 
 ## [Unreleased]
 
+## [1.4.3] - 2026-12-09
+
+### Changed
+
+- corrected `.github/copilot-instructions.md` to state that the `project/` variant drops the `article` class option and adds `openright`
+- updated the shared ignore rules of `rios0rios0/pipelines` in `.gitignore`
+
 ## [1.4.2] - 2026-11-04
 
 ### Changed
